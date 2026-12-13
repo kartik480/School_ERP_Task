@@ -1,0 +1,5 @@
+@extends('errors.minimal')
+@section('code', '409')
+@section('title', 'Already decided')
+@section('message', $exception->getMessage() ?: 'This request has already been handled.')
+@section('action', 'Back to the queue')

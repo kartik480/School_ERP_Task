@@ -1,0 +1,5 @@
+@extends('errors.minimal')
+@section('code', '419')
+@section('title', 'Your session expired')
+@section('message', 'For your security the page expired before it was submitted. Sign in again and retry; nothing was saved.')
+@section('action', 'Sign in again')
